@@ -2,7 +2,7 @@
 * [공감병동](https://github.com/daeseongkim05/GGBD/wiki)
 * [Stack](https://github.com/daeseongkim05/GGBD/wiki/Stack)
 
-## TEAM: Codemon
+## About TEAM
 * [Team Members](https://github.com/daeseongkim05/GGBD/wiki/Team-Members)
 * [Team Rule](https://github.com/daeseongkim05/GGBD/wiki/Team-Rule)
 * [Minutes Of Meeting](https://github.com/daeseongkim05/GGBD/projects/2)
