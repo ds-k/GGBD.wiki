@@ -1,6 +1,6 @@
 ## About Project
 * [공감병동](https://github.com/daeseongkim05/GGBD/wiki)
-* [Stack]()
+* [Stack](https://github.com/daeseongkim05/GGBD/wiki/Stack)
 
 ## TEAM: Codemon
 * [Team Members]()
