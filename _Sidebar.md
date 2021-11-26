@@ -9,7 +9,7 @@
 
 ## Service Requirements
 * [Flow Chart](https://github.com/daeseongkim05/GGBD/wiki/Flow-Chart)
-* [DB Schema]()
+* [DB Schema](https://github.com/daeseongkim05/GGBD/wiki/DB-Schema)
 * [API Document]()
 * [Wireframe]()
 * [UI Design]()
