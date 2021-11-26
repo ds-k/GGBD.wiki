@@ -3,7 +3,7 @@
 * [Stack](https://github.com/daeseongkim05/GGBD/wiki/Stack)
 
 ## TEAM: Codemon
-* [Team Members]()
+* [Team Members](https://github.com/daeseongkim05/GGBD/wiki/Team-Members)
 * [Team Rule]()
 * [Minutes Of Meeting](https://github.com/daeseongkim05/GGBD/projects/2)
 
