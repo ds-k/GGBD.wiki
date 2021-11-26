@@ -4,7 +4,7 @@
 
 ## TEAM: Codemon
 * [Team Members](https://github.com/daeseongkim05/GGBD/wiki/Team-Members)
-* [Team Rule]()
+* [Team Rule](https://github.com/daeseongkim05/GGBD/wiki/Team-Rule)
 * [Minutes Of Meeting](https://github.com/daeseongkim05/GGBD/projects/2)
 
 ## Service Requirements
