@@ -7,3 +7,5 @@
 글을 적는 것만으로 많은 위로가 될 수 있다고 믿습니다.   
  
 `공감병동`에 글을 올리고 응원을 받아보세요. 
+
+<img width="600" alt="GGBD" src="https://user-images.githubusercontent.com/85698976/143732171-de94d3f4-45d2-408a-a176-9b894b6fcf77.png">
