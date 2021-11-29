@@ -1,3 +1,3 @@
 ## 기술 스택
 
-<img width="800" alt="GGBD" src="https://user-images.githubusercontent.com/85698976/143731960-0e5aafa4-d12b-4313-9d7c-89d2cb006927.png">
+<img width="800" alt="GGBD" src="https://user-images.githubusercontent.com/85698976/143890468-0b0a9436-e796-48b0-af76-2f4dd7e4be3e.png">
