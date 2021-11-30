@@ -45,6 +45,5 @@ UPDATE *_server initial setting
 * master branch에서는 배포 준비를 위해 console.log나 사용하지 않은 변수 등 불필요한 코드들을 모두 제거한 상태여야 합니다.
 
 #### 2) 브랜치명 예시
-* Client - Feat/{페이지 이름}
-
-* Server - Feat/{라우터 이름}
+* Client - Feat/{기능}
+* Server - Feat/{기능}
