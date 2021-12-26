@@ -12,7 +12,7 @@
 * [DB Schema](https://github.com/daeseongkim05/GGBD/wiki/DB-Schema)
 * [API Document]()
 * [Wireframe](https://github.com/daeseongkim05/GGBD/wiki/Wireframe)
-* [UI Design]()
+* [UI Design](https://github.com/daeseongkim05/GGBD/wiki/UI-Design)
 
 ## Final
 * [Final Web View]()
