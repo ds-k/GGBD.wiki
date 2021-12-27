@@ -14,4 +14,4 @@
 * [UI Design](https://github.com/daeseongkim05/GGBD/wiki/UI-Design)
 
 ## Final
-* [Final Web View]()
+* [Web Link](https://gong-gam.site/)
